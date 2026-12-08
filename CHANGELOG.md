@@ -8,6 +8,10 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
+## Unreleased
+
+- chore: update Go to 1.27.5 and github.com/aws/aws-sdk-go-v2 to v1.49.1, github.com/aws/aws-sdk-go-v2/credentials to v1.21.9, github.com/aws/aws-sdk-go-v2/feature/s3/manager to v1.23.36, github.com/aws/aws-sdk-go-v2/service/s3 to v1.117.2, github.com/aws/smithy-go to v1.29.0, github.com/bborbe/errors to v1.7.2, github.com/bborbe/sentry to v1.11.2, github.com/bborbe/service to v1.12.3, github.com/onsi/ginkgo/v2 to v2.35.0
+
 ## v0.2.16
 
 - chore: update github.com/aws/aws-sdk-go-v2 to v1.49.0, github.com/aws/aws-sdk-go-v2/credentials to v1.21.7, github.com/aws/aws-sdk-go-v2/feature/s3/manager to v1.23.34, github.com/aws/aws-sdk-go-v2/service/s3 to v1.117.1, github.com/aws/smithy-go to v1.28.13
