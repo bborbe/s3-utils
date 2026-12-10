@@ -8,7 +8,7 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
-## Unreleased
+## v0.2.18
 
 - chore: update github.com/aws/aws-sdk-go-v2/credentials to v1.21.10, github.com/aws/aws-sdk-go-v2/feature/s3/manager to v1.23.37, github.com/aws/aws-sdk-go-v2/service/s3 to v1.118.0, github.com/bborbe/errors to v1.7.3, github.com/bborbe/sentry to v1.11.3, github.com/bborbe/service to v1.12.4, github.com/onsi/ginkgo/v2 to v2.36.0, github.com/onsi/gomega to v1.45.0
 
